@@ -21,7 +21,7 @@
     "dotenv": "18.0.10",
     "express": "5.3.0",
     "http-errors": "2.0.1",
-    "mongoose": "9.13.1",
+    "mongoose": "9.13.2",
     "morgan": "1.12.1",
     "pug": "3.0.4",
     "ts-cache-mongoose": "2.5.0",
@@ -29,7 +29,7 @@
     "ts-patch-mongoose": "4.0.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/cookie-parser": "1.4.10",
     "@types/debug": "4.1.13",
     "@types/express": "5.0.6",
